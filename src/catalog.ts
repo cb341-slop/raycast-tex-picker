@@ -5,6 +5,12 @@ export type SymbolEntry = {
   name: string;
   category: string;
   keywords: string[];
+  aliases?: SearchAlias[];
+};
+
+export type SearchAlias = {
+  term: string;
+  priority: "recommended" | "optional";
 };
 
 export const symbols: SymbolEntry[] = [

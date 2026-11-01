@@ -7,7 +7,8 @@ import {
   Keyboard,
 } from "@raycast/api";
 import { useEffect, useMemo, useState } from "react";
-import { symbols, type SymbolEntry } from "./catalog";
+import type { SymbolEntry } from "./catalog";
+import { symbols } from "./catalog.generated";
 import { scoreEntry } from "./search";
 
 const FAVORITES_KEY = "favorite-symbol-ids";
@@ -22,6 +23,10 @@ const categoryColors: Record<string, string> = {
   Arrows: "#df5353",
   Geometry: "#a26b32",
   "Number Sets": "#607c35",
+  "Scientific Constants": "#7057a8",
+  "Powers & Scripts": "#3d7792",
+  Subscripts: "#8b5f39",
+  Fractions: "#557a68",
   Delimiters: "#c34e91",
   Miscellaneous: "#747b86",
 };
@@ -176,6 +181,7 @@ export default function Command() {
                 entry.tex,
                 entry.category,
                 ...entry.keywords,
+                ...(entry.aliases?.map((alias) => alias.term) ?? []),
               ]}
               actions={
                 <ActionPanel>
