@@ -372,7 +372,7 @@ add(
 );
 add(
   "56-there-exists",
-  ["exists", "there is", "some x", "existential quantifier"],
+  ["there exists", "there is", "some x", "existential quantifier"],
   "Common plain-text and spoken forms.",
 );
 add(
@@ -454,7 +454,7 @@ add(
 );
 add(
   "74-logical-not",
-  ["not", "negation", "¬p", "!p"],
+  ["not", "negation", "!", "lnot", "\\lnot", "¬p", "!p"],
   "Plain-text and programming forms.",
 );
 add(
@@ -477,7 +477,11 @@ add(
   ["true", "tautology", "truth", "top type"],
   "Logic and type-theory terminology.",
 );
-add("79-therefore", ["therefore sign", "so", "thus"], "Spoken descriptions.");
+add(
+  "79-therefore",
+  ["there", "there.", "there..", "there...", "there…", "therefore sign", "so", "thus"],
+  "Common abbreviations and spoken descriptions.",
+);
 add("80-because", ["because sign", "since"], "Spoken descriptions.");
 
 // Relations and their keyboard equivalents.
@@ -1237,15 +1241,16 @@ function scoreEntry(entry, rawQuery) {
   const equals = (value) => value.toLocaleLowerCase() === lowerQuery;
 
   if (entry.symbol === query) return { score: 0, reason: "exact symbol" };
-  if (entry.tex === query) return { score: 1, reason: "exact TeX" };
   if (/^[A-Z]$/.test(query)) {
     const blackboard = entry.tex.match(/^\\mathbb\{([A-Z])\}$/)?.[1];
     if (blackboard === query)
-      return { score: 2, reason: "blackboard-bold letter shortcut" };
+      return { score: 1, reason: "blackboard-bold letter shortcut" };
+    if (entry.tex === query) return { score: 2, reason: "exact TeX" };
     if (entry.tex.includes(query))
       return { score: 7, reason: "case-exact TeX letter" };
     return undefined;
   }
+  if (entry.tex === query) return { score: 1, reason: "exact TeX" };
   if (equals(entry.name)) return { score: 2, reason: "exact name" };
   if (recommended.some(equals))
     return { score: 3, reason: "exact recommended alias" };
@@ -1309,6 +1314,23 @@ const examples = [
   ["big Q", "222-rationals"],
   ["big C", "224-complex-numbers"],
   ["R", "223-reals"],
+  ["N", "220-naturals"],
+  ["Z", "221-integers"],
+  ["C", "224-complex-numbers"],
+  ["capital nu", "36-capital-nu"],
+  ["the", "79-therefore"],
+  ["ther", "79-therefore"],
+  ["there", "79-therefore"],
+  ["THERE..", "79-therefore"],
+  ["there exists", "56-there-exists"],
+  ["ex", "56-there-exists"],
+  ["exist", "56-there-exists"],
+  ["exists", "56-there-exists"],
+  ["exponent 3", "proposed-superscript-3"],
+  ["not", "74-logical-not"],
+  ["!p", "74-logical-not"],
+  ["not in", "59-not-element-of"],
+  ["does not divide", "102-does-not-divide"],
   ["Q", "222-rationals"],
   ["q", "115-square-root"],
   ["gof", "112-composition"],
@@ -1321,6 +1343,7 @@ const examples = [
   ["to the fifth", "proposed-superscript-5"],
   ["superscript 9", "proposed-superscript-9"],
   ["subscript 2", "proposed-subscript-2"],
+  ["_a", "proposed-subscript-a"],
   ["_2", "proposed-subscript-2"],
   ["below two", "proposed-subscript-2"],
   ["subscript i", "proposed-subscript-i"],

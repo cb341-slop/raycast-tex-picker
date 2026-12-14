@@ -560,7 +560,7 @@ export const symbols: SymbolEntry[] = [
     id: "56-there-exists",
     symbol: "∃",
     tex: "\\exists",
-    name: "there exists",
+    name: "exists",
     category: "Logic & Sets",
     keywords: ["exists existential some", "exists", "existential", "some"],
   },
@@ -750,7 +750,7 @@ export const symbols: SymbolEntry[] = [
     tex: "\\neg",
     name: "logical not",
     category: "Logic & Sets",
-    keywords: ["negation not false", "negation", "not", "false"],
+    keywords: ["negation not false", "negation", "false"],
   },
   {
     id: "75-direct-sum",

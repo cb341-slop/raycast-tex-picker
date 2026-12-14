@@ -22,17 +22,18 @@ export function scoreEntry(
     value.toLocaleLowerCase() === lowerQuery;
 
   if (entry.symbol === query) return 0;
-  if (entry.tex === query) return 1;
 
   // A single uppercase letter is an intentional shortcut for a blackboard-bold
   // number set. Other matches must preserve the typed case in the TeX command.
   if (/^[A-Z]$/.test(query)) {
     const blackboardLetter = entry.tex.match(/^\\mathbb\{([A-Z])\}$/)?.[1];
-    if (blackboardLetter === query) return 2;
+    if (blackboardLetter === query) return 1;
+    if (entry.tex === query) return 2;
     if (entry.tex.includes(query)) return 7;
     return undefined;
   }
 
+  if (entry.tex === query) return 1;
   if (equalsQuery(entry.name)) return 2;
   if (recommended.some(equalsQuery)) return 3;
   if (optional.some(equalsQuery)) return 4;

@@ -1033,7 +1033,7 @@ export const symbols: SymbolEntry[] = [
     "id": "56-there-exists",
     "symbol": "∃",
     "tex": "\\exists",
-    "name": "there exists",
+    "name": "exists",
     "category": "Logic & Sets",
     "keywords": [
       "exists existential some",
@@ -1042,6 +1042,10 @@ export const symbols: SymbolEntry[] = [
       "some"
     ],
     "aliases": [
+      {
+        "term": "there exists",
+        "priority": "recommended"
+      },
       {
         "term": "there is",
         "priority": "recommended"
@@ -1470,10 +1474,25 @@ export const symbols: SymbolEntry[] = [
     "keywords": [
       "negation not false",
       "negation",
-      "not",
       "false"
     ],
     "aliases": [
+      {
+        "term": "not",
+        "priority": "recommended"
+      },
+      {
+        "term": "!",
+        "priority": "recommended"
+      },
+      {
+        "term": "lnot",
+        "priority": "recommended"
+      },
+      {
+        "term": "\\lnot",
+        "priority": "recommended"
+      },
       {
         "term": "¬p",
         "priority": "recommended"
@@ -1596,6 +1615,26 @@ export const symbols: SymbolEntry[] = [
       "consequently"
     ],
     "aliases": [
+      {
+        "term": "there",
+        "priority": "recommended"
+      },
+      {
+        "term": "there.",
+        "priority": "recommended"
+      },
+      {
+        "term": "there..",
+        "priority": "recommended"
+      },
+      {
+        "term": "there...",
+        "priority": "recommended"
+      },
+      {
+        "term": "there…",
+        "priority": "recommended"
+      },
       {
         "term": "therefore sign",
         "priority": "recommended"
