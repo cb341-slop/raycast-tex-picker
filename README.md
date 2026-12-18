@@ -46,6 +46,20 @@ Shorthand, mathematical vocabulary, visual descriptions, exact TeX commands, and
 
 Search works locally across 292 catalog entries in 14 categories with more than 900 curated aliases. Explore the [interactive search preview](search-keywords-proposal.html) for the full vocabulary.
 
+## Browse the symbol catalog
+
+The category dropdown opens a color-coded grid with the Unicode glyph, its name, and its TeX command. Click any of these screenshots for a full-size view.
+
+| | |
+| --- | --- |
+| **Greek (55)**<br>[![Greek symbols](docs/categories/greek.jpg)](docs/categories/greek.jpg) | **Logic & Sets (26)**<br>[![Logic and sets](docs/categories/logic-sets.jpg)](docs/categories/logic-sets.jpg) |
+| **Relations (24)**<br>[![Relations](docs/categories/relations.jpg)](docs/categories/relations.jpg) | **Operators (23)**<br>[![Operators](docs/categories/operators.jpg)](docs/categories/operators.jpg) |
+| **Calculus (16)**<br>[![Calculus](docs/categories/calculus.jpg)](docs/categories/calculus.jpg) | **Arrows (26)**<br>[![Arrows](docs/categories/arrows.jpg)](docs/categories/arrows.jpg) |
+| **Geometry (11)**<br>[![Geometry](docs/categories/geometry.jpg)](docs/categories/geometry.jpg) | **Delimiters (15)**<br>[![Delimiters](docs/categories/delimiters.jpg)](docs/categories/delimiters.jpg) |
+| **Number Sets (5)**<br>[![Number sets](docs/categories/number-sets.jpg)](docs/categories/number-sets.jpg) | **Scientific Constants (1)**<br>[![Scientific constants](docs/categories/scientific-constants.jpg)](docs/categories/scientific-constants.jpg) |
+| **Powers & Scripts (10)**<br>[![Powers and scripts](docs/categories/powers-scripts.jpg)](docs/categories/powers-scripts.jpg) | **Subscripts (38)**<br>[![Subscripts](docs/categories/subscripts.jpg)](docs/categories/subscripts.jpg) |
+| **Fractions (18)**<br>[![Fractions](docs/categories/fractions.jpg)](docs/categories/fractions.jpg) | **Miscellaneous (24)**<br>[![Miscellaneous symbols](docs/categories/miscellaneous.jpg)](docs/categories/miscellaneous.jpg) |
+
 ## Use
 
 - Open **Search TeX Symbols** in Raycast and start typing. Assign it a global hotkey for immediate access while writing notes or working in an editor.
